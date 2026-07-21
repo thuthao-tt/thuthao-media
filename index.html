@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nguyễn Thị Thu Thảo — Content Creator | Video Editor | Social Media Intern</title>
+  <meta name="description" content="Portfolio cá nhân của Nguyễn Thị Thu Thảo - Content Creator, Video Editor & Social Media Intern. Sinh viên Truyền thông Đa phương tiện ĐH Hòa Bình.">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Professional Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="logo">
+        <span class="logo-signature">Thu Thảo</span>
+      </a>
+      
+      <nav class="nav-links">
+        <a href="#about" class="nav-link">Giới Thiệu</a>
+        <a href="#skills" class="nav-link">Kỹ Năng</a>
+        <a href="#experience" class="nav-link">Kinh Nghiệm</a>
+        <a href="#achievements" class="nav-link">Thành Tích</a>
+        <a href="#projects" class="nav-link">Dự Án Thực Tế</a>
+        <a href="#contact" class="nav-link">Liên Hệ</a>
+      </nav>
+      
+      <a href="#contact" class="btn btn-primary btn-sm">
+        <i class="fa-solid fa-paper-plane"></i>
+        Liên Hệ Hợp Tác
+      </a>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION WITH AMBIENT MOTION -->
+  <section class="hero" id="hero">
+    <!-- Ambient Animated Glowing Orbs -->
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+
+    <div class="container hero-grid">
+      <div class="hero-content reveal-left">
+        <div class="hero-tag">
+          <i class="fa-solid fa-graduation-cap"></i> TRUYỀN THÔNG ĐA PHƯƠNG TIỆN — ĐẠI HỌC HOÀ BÌNH (2024–2028)
+        </div>
+
+        <h1 class="hero-name-title">Nguyễn Thị <span>Thu Thảo</span></h1>
+        
+        <!-- Interactive Role Chips -->
+        <div class="hero-role-subtitle">
+          <span class="role-chip"><i class="fa-solid fa-pen-nib"></i> Content Creator</span>
+          <span class="role-chip"><i class="fa-solid fa-video"></i> Video Editor</span>
+          <span class="role-chip"><i class="fa-solid fa-users"></i> Social Media Intern</span>
+        </div>
+
+        <p class="hero-bio">
+          Sinh viên ngành <strong>Truyền thông Đa phương tiện</strong> với đam mê kể chuyện bằng hình ảnh. Chuyên biên tập <strong>Video ngắn thu hút cho KOC/KOL</strong> và phát triển các <strong>cộng đồng trực tuyến đa dạng</strong>.
+        </p>
+
+        <!-- STATS BADGES BAR -->
+        <div class="hero-stats-bar reveal delay-1">
+          <div class="hero-stat-card">
+            <div class="hero-stat-num" data-target="600">600+</div>
+            <div class="hero-stat-lbl">Video Ngắn Hoàn Thành</div>
+          </div>
+
+          <div class="hero-stat-card">
+            <div class="hero-stat-num" data-target="60">10k – 60k+</div>
+            <div class="hero-stat-lbl">Followers Trang Page</div>
+          </div>
+
+          <div class="hero-stat-card">
+            <div class="hero-stat-num" data-target="149">149k</div>
+            <div class="hero-stat-lbl">Top Single Video Views</div>
+          </div>
+        </div>
+
+        <!-- ACTION BUTTONS -->
+        <div class="hero-actions reveal delay-2">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fa-solid fa-folder-open"></i> Xem Dự Án & Kênh
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            <i class="fa-solid fa-envelope"></i> Thông Tin Liên Hệ
+          </a>
+        </div>
+      </div>
+
+      <!-- HERO PHOTO FRAME WITH FLOATING BADGES & 3D TILT EFFECT -->
+      <div class="hero-image-wrapper reveal-right">
+        <!-- Professional Profile Note -->
+        <div style="position: absolute; top: -38px; left: -10px; z-index: 15;">
+          <span class="handwritten-note">Profile Thu Thảo</span>
+        </div>
+
+        <!-- Mini Floating Skill Pills -->
+        <div class="floating-mini-pill pill-top-right">
+          <i class="fa-solid fa-scissors" style="color: var(--primary);"></i> CapCut PC Pro
+        </div>
+        <div class="floating-mini-pill pill-bottom-left">
+          <i class="fa-solid fa-bolt" style="color: #EAB308;"></i> 600+ Short Videos
+        </div>
+
+        <div class="hero-portrait-card" id="portrait-card">
+          <div class="portrait-img-box">
+            <img src="profile_avatar.jpg" alt="Nguyễn Thị Thu Thảo Avatar">
+          </div>
+          
+          <div class="floating-badge">
+            <div class="badge-sparkle">
+              <i class="fa-solid fa-award"></i>
+            </div>
+            <div>
+              <div class="badge-text-title">1 Năm Kinh Nghiệm</div>
+              <div class="badge-text-sub">Freelance Creator & Editor</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT & EDUCATION SECTION -->
+  <section class="section section-subtle" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">TỔNG QUAN HỒ SƠ</div>
+        <h2 class="section-title">Giới Thiệu <span>Hành Trình Sáng Tạo</span></h2>
+      </div>
+
+      <div style="max-width: 880px; margin: 0 auto;" class="reveal-zoom">
+        <div class="profile-quote-card">
+          <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+          
+          <h3 style="font-size: 1.4rem; color: var(--text-heading); margin-bottom: 0.75rem;">
+            Nguyễn Thị Thu Thảo — Hồ Sơ Năng Lực Cá Nhân
+          </h3>
+          
+          <p style="font-size: 1.05rem; color: var(--text-body); line-height: 1.8;">
+            Em hiện tại là sinh viên năm 2 sắp sang năm 3 ngành truyền thông đa phương tiện. Đam mê kể chuyện bằng hình ảnh và sáng tạo nội dung, em đã có kinh nghiệm biên tập các video thu hút cho KOC/KOL và quản lý các cộng đồng trực tuyến đa dạng.
+          </p>
+
+          <!-- FEATURE HIGHLIGHT PILLS -->
+          <div class="about-feature-pills">
+            <div class="about-pill">
+              <i class="fa-solid fa-graduation-cap"></i> Sinh viên năm 3 ĐH Hòa Bình
+            </div>
+            <div class="about-pill">
+              <i class="fa-solid fa-film"></i> Biên tập Video KOC/KOL
+            </div>
+            <div class="about-pill">
+              <i class="fa-solid fa-users"></i> Phát triển Cộng đồng Mạng Xã Hội
+            </div>
+          </div>
+
+          <div class="about-edu-box">
+            <div class="edu-icon">
+              <i class="fa-solid fa-university"></i>
+            </div>
+            <div>
+              <div style="font-size: 0.775rem; font-weight: 700; color: var(--primary); text-transform: uppercase;">TRÌNH ĐỘ HỌC VẤN CHÍNH THỨC</div>
+              <div style="font-size: 1.05rem; font-weight: 800; color: var(--text-heading); margin-top: 0.15rem;">
+                Đại học Hoà Bình (Chuyên ngành : Truyền thông đa phương tiện) 2024–2028
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CORE SKILLS SECTION -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">NĂNG LỰC CHUYÊN MÔN</div>
+        <h2 class="section-title">Kỹ Năng <span>Cá Nhân</span></h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal delay-1">
+          <div class="skill-icon">
+            <i class="fa-solid fa-camera-retro"></i>
+          </div>
+          <div class="skill-title">Sản xuất truyền thông</div>
+          <div class="skill-desc">
+            Kiến thức cơ bản về nhiếp ảnh, quay phim và kể chuyện bằng hình ảnh.
+          </div>
+        </div>
+
+        <div class="skill-card reveal delay-2">
+          <div class="skill-icon">
+            <i class="fa-solid fa-laptop-code"></i>
+          </div>
+          <div class="skill-title">Phần mềm biên tập</div>
+          <div class="skill-desc">
+            Thành thạo Capcut pc, Canva,....
+          </div>
+        </div>
+
+        <div class="skill-card reveal delay-3">
+          <div class="skill-icon">
+            <div style="font-size: 1.35rem;"><i class="fa-solid fa-pen-nib"></i></div>
+          </div>
+          <div class="skill-title">Sáng tạo nội dung</div>
+          <div class="skill-desc">
+            Viết nội dung, sáng tạo nội dung số, Quản lý và phát triển các nền tảng mạng xã hội.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE SECTION -->
+  <section class="section section-subtle" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">QUÁ TRÌNH LÀM VIỆC</div>
+        <h2 class="section-title">Kinh Nghiệm <span>Làm Việc</span></h2>
+      </div>
+
+      <div class="exp-grid">
+        <!-- JOB 1 -->
+        <div class="exp-card reveal-left">
+          <span class="exp-tag">FREELANCE CREATOR</span>
+          <h3 class="exp-title">Freelance video editor & Content creator</h3>
+          <div class="exp-subtitle">1 năm kinh nghiệm ( hợp tác độc lập với các KOC/KOL )</div>
+
+          <ul class="exp-list">
+            <li>
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Chỉnh sửa, xây dựng phong cách và tối ưu hóa nội dung video phù hợp với định hướng thương hiệu và tệp khán giả của nhiều KOC/KOL.</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Nâng cao mức độ thu hút của video thông qua việc cắt ghép chính xác, xử lý âm thanh.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- JOB 2 -->
+        <div class="exp-card reveal-right">
+          <span class="exp-tag">SOCIAL MEDIA</span>
+          <h3 class="exp-title">Quản lý Fanpage mạng xã hội</h3>
+          <div class="exp-subtitle">Quản lý và phát triển cộng đồng</div>
+
+          <ul class="exp-list">
+            <li>
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Lên ý tưởng, thiết kế và đăng tải nội dung cho nhiều nền tảng cộng đồng như : Tàng Tư Viên, Thở thôi cũng xinh, Họa vô đơn chí,.....</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Theo dõi sự phát triển của cộng đồng, duy trì sự nhất quán trong giọng điệu thương hiệu và tương tác với người theo dõi nhằm tăng mức độ gắn kết.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS SECTION -->
+  <section class="section" id="achievements">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">KẾT QUẢ ĐẠT ĐƯỢC</div>
+        <h2 class="section-title">Thành Tích <span>Nổi Bật</span></h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal delay-1">
+          <div class="skill-icon">
+            <i class="fa-solid fa-clapperboard"></i>
+          </div>
+          <div class="skill-title">600+ Video Ngắn</div>
+          <div class="skill-desc">
+            600+ video ngắn hợp tác với KOC Thùy Trang, Kim Thư, mẫu nhí Bé Nemo,....
+          </div>
+        </div>
+
+        <div class="skill-card reveal delay-2">
+          <div class="skill-icon">
+            <i class="fa-solid fa-handshake"></i>
+          </div>
+          <div class="skill-title">Hợp Tác Nhãn Hàng</div>
+          <div class="skill-desc">
+            Hợp tác với các nhãn hàng : Trà Phúc An Yên, Siro ăn ngon Kodomo Nhật bản, nồi cơm điện và bếp từ Mishio, các brand thời trang nhỏ lẻ,....
+          </div>
+        </div>
+
+        <div class="skill-card reveal delay-3">
+          <div class="skill-icon">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+          <div class="skill-title">Phát Triển Fanpage</div>
+          <div class="skill-desc">
+            Quản lý các trang page từ 10k -> 60K follower. Video cao nhất đạt 149k lượt xem.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SHOWCASE SECTION (SEPARATE TIKTOK & FANPAGE) -->
+  <section class="section section-subtle" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">HÌNH ẢNH DỰ ÁN THỰC TẾ</div>
+        <h2 class="section-title">Dự Án TikTok & Fanpage <span>Đã Triển Khai</span></h2>
+        <p class="section-description">
+          Trình chiếu tương tác kết quả thực tế từ các Kênh TikTok và Trang Fanpage Facebook Thảo đã thực hiện.
+        </p>
+      </div>
+
+      <!-- 1. SUBSECTION: KÊNH TIKTOK -->
+      <div class="subsection-header-bar reveal">
+        <div class="subsection-header-title">
+          <div class="subsection-icon-badge tiktok-bg">
+            <i class="fa-brands fa-tiktok"></i>
+          </div>
+          <span>Kênh TikTok Đã Thực Hiện</span>
+        </div>
+        <span class="subsection-count-pill"><i class="fa-solid fa-layer-group"></i> 2 Kênh Triển Khai</span>
+      </div>
+
+      <div class="carousel-wrapper reveal-zoom" id="tiktok-wrapper">
+        <button class="carousel-nav-btn carousel-prev" id="tiktok-prev" aria-label="Previous Slide">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button class="carousel-nav-btn carousel-next" id="tiktok-next" aria-label="Next Slide">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+        <div class="carousel-viewport">
+          <div class="carousel-track" id="tiktok-carousel-track">
+
+            <!-- TIKTOK CARD 1: Trà Tiệm Phúc An Yên -->
+            <div class="carousel-slide">
+              <div class="fanpage-case-card">
+                <div class="fanpage-case-header">
+                  <div class="fanpage-name"><i class="fa-brands fa-tiktok" style="color: var(--primary); margin-right: 0.4rem;"></i> Phúc An Yên</div>
+                  <span class="fanpage-badge">40,2K Follows</span>
+                </div>
+                <div class="fanpage-preview-box preview-image" data-img="KENH_TIKTOK/z8065378971509_cfd8e32ab91a4bdcb7014ad27612bc87.jpg">
+                  <img src="KENH_TIKTOK/z8065378971509_cfd8e32ab91a4bdcb7014ad27612bc87.jpg" alt="Trà Tiệm Phúc An Yên">
+                  <div class="fanpage-preview-overlay">
+                    <span class="btn btn-secondary btn-sm"><i class="fa-solid fa-expand"></i> Xem Chi Tiết</span>
+                  </div>
+                </div>
+                <div class="fanpage-case-footer">
+                  <div class="fanpage-metric-pill"><i class="fa-solid fa-heart"></i> 311,3K Lượt Thích Kênh</div>
+                  <div style="font-size: 0.825rem; color: var(--text-muted);">Kênh TikTok Trà Hoa Thảo Mộc Sức Khỏe</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- TIKTOK CARD 2: Kodomo Nhật Bản -->
+            <div class="carousel-slide">
+              <div class="fanpage-case-card">
+                <div class="fanpage-case-header">
+                  <div class="fanpage-name"><i class="fa-brands fa-tiktok" style="color: var(--primary); margin-right: 0.4rem;"></i> Kodomo Nhật Bản</div>
+                  <span class="fanpage-badge">Thương Hiệu Mẹ & Bé</span>
+                </div>
+                <div class="fanpage-preview-box preview-image" data-img="KENH_TIKTOK/z8065378983396_2446f86b2de1812c576befae0a06e533.jpg">
+                  <img src="KENH_TIKTOK/z8065378983396_2446f86b2de1812c576befae0a06e533.jpg" alt="Kodomo Nhật Bản">
+                  <div class="fanpage-preview-overlay">
+                    <span class="btn btn-secondary btn-sm"><i class="fa-solid fa-expand"></i> Xem Chi Tiết</span>
+                  </div>
+                </div>
+                <div class="fanpage-case-footer">
+                  <div class="fanpage-metric-pill"><i class="fa-solid fa-thumbs-up"></i> 86,5K Lượt Thích Kênh</div>
+                  <div style="font-size: 0.825rem; color: var(--text-muted);">Siro Ăn Ngon Kodomo Nhật Bản Chính Hãng</div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="carousel-dots" id="tiktok-dots"></div>
+      </div>
+
+      <!-- 2. SUBSECTION: FANPAGE FACEBOOK -->
+      <div class="subsection-header-bar reveal" style="margin-top: 2rem;">
+        <div class="subsection-header-title">
+          <div class="subsection-icon-badge facebook-bg">
+            <i class="fa-brands fa-facebook-f"></i>
+          </div>
+          <span>Dự Án Quản Lý & Phát Triển Fanpage Facebook</span>
+        </div>
+        <span class="subsection-count-pill"><i class="fa-solid fa-layer-group"></i> 10 Trang Quản Lý</span>
+      </div>
+
+      <div class="carousel-wrapper reveal-zoom" id="fanpage-wrapper">
+        <button class="carousel-nav-btn carousel-prev" id="fanpage-prev" aria-label="Previous Slide">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button class="carousel-nav-btn carousel-next" id="fanpage-next" aria-label="Next Slide">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+        <div class="carousel-viewport">
+          <div class="carousel-track" id="fanpage-carousel-track">
+
+            <!-- 1. Sơ Hở Là Dỗi (63K) -->
+            <div class="carousel-slide">
+              <div class="fanpage-case-card">
+                <div class="fanpage-case-header">
+                  <div class="fanpage-name"><i class="fa-brands fa-facebook" style="color: #1877F2; margin-right: 0.4rem;"></i> Sơ hở là dỗi</div>
+                  <span class="fanpage-badge">63K Follows</span>
+                </div>
+                <div class="fanpage-preview-box preview-image" data-img="ẢNH PAGE/z8065374412439_bc6680a8387c0124e520da830cf47d7a.jpg">
+                  <img src="ẢNH PAGE/z8065374412439_bc6680a8387c0124e520da830cf47d7a.jpg" alt="Sơ hở là dỗi">
+                  <div class="fanpage-preview-overlay">
+                    <span class="btn btn-secondary btn-sm"><i class="fa-solid fa-expand"></i> Xem Chi Tiết</span>
+                  </div>
+                </div>
+                <div class="fanpage-case-footer">
+                  <div class="fanpage-metric-pill"><i class="fa-solid fa-chart-line"></i> Top Video: 149K lượt xem</div>
+                  <div style="font-size: 0.825rem; color: var(--text-muted);">Sáng tạo nội dung số & tương tác cao</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2. Họa Vô Đơn Chí (46K) -->
+            <div class="carousel-slide">
+              <div class="fanpage-case-card">
+                <div class="fanpage-case-header">
+                  <div class="fanpage-name"><i class="fa-brands fa-facebook" style="color: #1877F2; margin-right: 0.4rem;"></i> Họa Vô Đơn Chí</div>
+                  <span class="fanpage-badge">46K Follows</span>
+                </div>
+                <div class="fanpage-preview-box preview-image" data-img="ẢNH PAGE/z8065374420191_2d095c5eec383899307629e23da1243f.jpg">
+                  <img src="ẢNH PAGE/z8065374420191_2d095c5eec383899307629e23da1243f.jpg" alt="Họa Vô Đơn Chí">
+                  <div class="fanpage-preview-overlay">
+                    <span class="btn btn-secondary btn-sm"><i class="fa-solid fa-expand"></i> Xem Chi Tiết</span>
+                  </div>
+                </div>
+                <div class="fanpage-case-footer">
+                  <div class="fanpage-metric-pill"><i class="fa-solid fa-users"></i> 46,000+ lượt thích & theo dõi</div>
+                  <div style="font-size: 0.825rem; color: var(--text-muted);">Quản lý nội dung & tăng trưởng tự nhiên</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3. Góc Nhỏ Thanh Xuân (40K) -->
+            <div class="carousel-slide">
+              <div class="fanpage-case-card">
+                <div class="fanpage-case-header">
+                  <div class="fanpage-name"><i class="fa-brands fa-facebook" style="color: #1877F2; margin-right: 0.4rem;"></i> Góc Nhỏ Thanh Xuân</div>
+                  <span class="fanpage-badge">40K Follows</span>
+                </div>
+                <div class="fanpage-preview-box preview-image" data-img="ẢNH PAGE/z8065374455546_a524a105d82df1dd26ef455ea36ebe70.jpg">
+                  <img src="ẢNH PAGE/z8065374455546_a524a105d82df1dd26ef455ea36ebe70.jpg" alt="Góc Nhỏ Thanh Xuân">
+                  <div class="fanpage-preview-overlay">
+                    <span class="btn btn-secondary btn-sm"><i class="fa-solid fa-expand"></i> Xem Chi Tiết</span>
+                  </div>
+                </div>
+                <div class="fanpage-case-footer">
+                  <div class="fanpage-metric-pill"><i class="fa-solid fa-heart"></i> 40,000+ người theo dõi</div>
+                  <div style="font-size: 0.825rem; color: var(--text-muted);">Biên tập bài viết & nội dung Tình yêu Giới trẻ</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4. Thở Thôi Cũng Xinh (36K) -->
+            <div class="carousel-slide">
+              <div class="fanpage-case-card">
+                <div class="fanpage-case-header">
+                  <div class="fanpage-name"><i class="fa-brands fa-facebook" style="color: #1877F2; margin-right: 0.4rem;"></i> Thở thôi cũng xinh</div>
+                  <span class="fanpage-badge">36K Follows</span>
+                </div>
+                <div class="fanpage-preview-box preview-image" data-img="ẢNH PAGE/z8065374431604_bc7f1af82a1055e9a42b68124e7b24ef.jpg">
+                  <img src="ẢNH PAGE/z8065374431604_bc7f1af82a1055e9a42b68124e7b24ef.jpg" alt="Thở thôi cũng xinh">
+                  <div class="fanpage-preview-overlay">
+                    <span class="btn btn-secondary btn-sm"><i class="fa-solid fa-expand"></i> Xem Chi Tiết</span>
+                  </div>
+                </div>
+                <div class="fanpage-case-footer">
+                  <div class="fanpage-metric-pill"><i class="fa-solid fa-bullhorn"></i> Agency Mạng Xã Hội</div>
+                  <div style="font-size: 0.825rem; color: var(--text-muted);">Duy trì giọng điệu thương hiệu nhất quán</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 5. Tàng Tư Viên (33K) -->
+            <div class="carousel-slide">
+              <div class="fanpage-case-card">
+                <div class="fanpage-case-header">
+                  <div class="fanpage-name"><i class="fa-brands fa-facebook" style="color: #1877F2; margin-right: 0.4rem;"></i> Tàng Tư Viên</div>
+                  <span class="fanpage-badge">33K Follows</span>
+                </div>
+                <div class="fanpage-preview-box preview-image" data-img="ẢNH PAGE/z8065374445003_bc55b93a1b6e9cf6ef942bbc6846c1c9.jpg">
+                  <img src="ẢNH PAGE/z8065374445003_bc55b93a1b6e9cf6ef942bbc6846c1c9.jpg" alt="Tàng Tư Viên">
+                  <div class="fanpage-preview-overlay">
+                    <span class="btn btn-secondary btn-sm"><i class="fa-solid fa-expand"></i> Xem Chi Tiết</span>
+                  </div>
+                </div>
+                <div class="fanpage-case-footer">
+                  <div class="fanpage-metric-pill"><i class="fa-solid fa-paw"></i> Kể chuyện Động vật Thú vị</div>
+                  <div style="font-size: 0.825rem; color: var(--text-muted);">Sáng tạo nội dung số & tương tác độc giả</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 6. Gió Và Mây (30K) -->
+            <div class="carousel-slide">
+              <div class="fanpage-case-card">
+                <div class="fanpage-case-header">
+                  <div class="fanpage-name"><i class="fa-brands fa-facebook" style="color: #1877F2; margin-right: 0.4rem;"></i> Gió Và Mây</div>
+                  <span class="fanpage-badge">30K Follows</span>
+                </div>
+                <div class="fanpage-preview-box preview-image" data-img="ẢNH PAGE/z8065374469667_7ed14d09ac0cfa5da13ad97e3e4cc5f8.jpg">
+                  <img src="ẢNH PAGE/z8065374469667_7ed14d09ac0cfa5da13ad97e3e4cc5f8.jpg" alt="Gió Và Mây">
+                  <div class="fanpage-preview-overlay">
+                    <span class="btn btn-secondary btn-sm"><i class="fa-solid fa-expand"></i> Xem Chi Tiết</span>
+                  </div>
+                </div>
+                <div class="fanpage-case-footer">
+                  <div class="fanpage-metric-pill"><i class="fa-solid fa-sparkles"></i> Review Làm Đẹp Gen Z</div>
+                  <div style="font-size: 0.825rem; color: var(--text-muted);">Mỹ phẩm, chăm sóc cá nhân & đồ chơi trending</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 7. Meow Cosplay (28K) -->
+            <div class="carousel-slide">
+              <div class="fanpage-case-card">
+                <div class="fanpage-case-header">
+                  <div class="fanpage-name"><i class="fa-brands fa-facebook" style="color: #1877F2; margin-right: 0.4rem;"></i> Meow Cosplay</div>
+                  <span class="fanpage-badge">28K Follows</span>
+                </div>
+                <div class="fanpage-preview-box preview-image" data-img="ẢNH PAGE/z8065374434550_1be030215bf6f0909dfb445df3748755.jpg">
+                  <img src="ẢNH PAGE/z8065374434550_1be030215bf6f0909dfb445df3748755.jpg" alt="Meow Cosplay">
+                  <div class="fanpage-preview-overlay">
+                    <span class="btn btn-secondary btn-sm"><i class="fa-solid fa-expand"></i> Xem Chi Tiết</span>
+                  </div>
+                </div>
+                <div class="fanpage-case-footer">
+                  <div class="fanpage-metric-pill"><i class="fa-solid fa-mask"></i> Blogger Cosplay & Giải Trí</div>
+                  <div style="font-size: 0.825rem; color: var(--text-muted);">Biên tập bài viết & điều phối nội dung cộng đồng</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 8. Kỳ Trí Giới (16K) -->
+            <div class="carousel-slide">
+              <div class="fanpage-case-card">
+                <div class="fanpage-case-header">
+                  <div class="fanpage-name"><i class="fa-brands fa-facebook" style="color: #1877F2; margin-right: 0.4rem;"></i> Kỳ Trí Giới</div>
+                  <span class="fanpage-badge">16K Follows</span>
+                </div>
+                <div class="fanpage-preview-box preview-image" data-img="ẢNH PAGE/z8065374421271_27e76c6d2b5cdcb07204ed47c70543f7.jpg">
+                  <img src="ẢNH PAGE/z8065374421271_27e76c6d2b5cdcb07204ed47c70543f7.jpg" alt="Kỳ Trí Giới">
+                  <div class="fanpage-preview-overlay">
+                    <span class="btn btn-secondary btn-sm"><i class="fa-solid fa-expand"></i> Xem Chi Tiết</span>
+                  </div>
+                </div>
+                <div class="fanpage-case-footer">
+                  <div class="fanpage-metric-pill"><i class="fa-solid fa-brain"></i> Kiến Thức Quanh Ta</div>
+                  <div style="font-size: 0.825rem; color: var(--text-muted);">Sáng tạo nội dung thông tin & bài viết bổ ích</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 9. Thế Giới 1 Phút (8.7K) -->
+            <div class="carousel-slide">
+              <div class="fanpage-case-card">
+                <div class="fanpage-case-header">
+                  <div class="fanpage-name"><i class="fa-brands fa-facebook" style="color: #1877F2; margin-right: 0.4rem;"></i> Thế Giới 1 Phút</div>
+                  <span class="fanpage-badge">8.7K Follows</span>
+                </div>
+                <div class="fanpage-preview-box preview-image" data-img="ẢNH PAGE/z8065374457863_0b240c8f6238e07ee7e1d544f050d494.jpg">
+                  <img src="ẢNH PAGE/z8065374457863_0b240c8f6238e07ee7e1d544f050d494.jpg" alt="Thế Giới 1 Phút">
+                  <div class="fanpage-preview-overlay">
+                    <span class="btn btn-secondary btn-sm"><i class="fa-solid fa-expand"></i> Xem Chi Tiết</span>
+                  </div>
+                </div>
+                <div class="fanpage-case-footer">
+                  <div class="fanpage-metric-pill"><i class="fa-solid fa-book-open"></i> Trang Web Giáo Dục</div>
+                  <div style="font-size: 0.825rem; color: var(--text-muted);">Tổng hợp kiến thức ngắn & bài viết giải mã</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 10. Vanh Coffee Thạch Đà (2.3K) -->
+            <div class="carousel-slide">
+              <div class="fanpage-case-card">
+                <div class="fanpage-case-header">
+                  <div class="fanpage-name"><i class="fa-brands fa-facebook" style="color: #1877F2; margin-right: 0.4rem;"></i> Vanh Coffee Thạch Đà</div>
+                  <span class="fanpage-badge">Brand F&B</span>
+                </div>
+                <div class="fanpage-preview-box preview-image" data-img="ẢNH PAGE/z8065374402218_df8bbd32ef48534efa229f8ab62bf518.jpg">
+                  <img src="ẢNH PAGE/z8065374402218_df8bbd32ef48534efa229f8ab62bf518.jpg" alt="Vanh Coffee Thạch Đà">
+                  <div class="fanpage-preview-overlay">
+                    <span class="btn btn-secondary btn-sm"><i class="fa-solid fa-expand"></i> Xem Chi Tiết</span>
+                  </div>
+                </div>
+                <div class="fanpage-case-footer">
+                  <div class="fanpage-metric-pill"><i class="fa-solid fa-store"></i> Quán Cà Phê & Quán Ăn</div>
+                  <div style="font-size: 0.825rem; color: var(--text-muted);">Định hình hình ảnh & quảng bá địa phương</div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="carousel-dots" id="fanpage-dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">THÔNG TIN LIÊN HỆ</div>
+        <h2 class="section-title">Liên Hệ <span>Trực Tiếp</span></h2>
+        <div style="margin-top: 0.25rem;">
+          <span class="handwritten-note">Liên Hệ Hợp Tác</span>
+        </div>
+      </div>
+
+      <div class="contact-card reveal-zoom">
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+          <div>
+            <div class="contact-lbl">ĐIỆN THOẠI / ZALO</div>
+            <div class="contact-val">
+              <a href="tel:0327446580" id="copy-phone">0327 446 580</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div>
+            <div class="contact-lbl">EMAIL</div>
+            <div class="contact-val">
+              <a href="mailto:thaoanhnguyen25112006@gmail.com">thaoanhnguyen25112006@gmail.com</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-brands fa-facebook"></i></div>
+          <div>
+            <div class="contact-lbl">FACEBOOK</div>
+            <div class="contact-val">
+              <span>Nguyen Thu Thao(tthao)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <div class="contact-lbl">ĐỊA CHỈ</div>
+            <div class="contact-val">Ha Noi, Viet Nam</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="lightbox-modal" id="lightbox-modal">
+    <button class="lightbox-close" id="lightbox-close">&times;</button>
+    <div class="lightbox-content">
+      <img src="" alt="Enlarged View" id="lightbox-img">
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast-container">
+    <div class="toast" id="toast">
+      <i class="fa-solid fa-circle-check" style="color: var(--primary-accent); margin-right: 0.5rem;"></i>
+      <span id="toast-message">Thông báo</span>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-logo">
+          <span class="logo-signature" style="-webkit-text-fill-color: #FFFFFF;">Thu Thảo</span>
+        </div>
+        <div style="font-size: 0.9rem; color: #94A3B8; font-family: var(--font-sans);">
+          CONTENT CREATOR • VIDEO EDITOR • SOCIAL MEDIA INTERN
+        </div>
+      </div>
+      <div class="footer-copy">
+        &copy; 2026 Nguyễn Thị Thu Thảo. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main Custom JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
